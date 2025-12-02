@@ -6,6 +6,9 @@ interface UserProfile {
     email: string;
     password: string;
     level: string;
+    programmingExp?: string;
+    roboticsBackground?: string;
+    primaryInterest?: string;
 }
 
 export default function AuthWrapper({ children }: { children: React.ReactNode }) {
@@ -16,6 +19,9 @@ export default function AuthWrapper({ children }: { children: React.ReactNode })
     const [password, setPassword] = useState('');
     const [confirmPassword, setConfirmPassword] = useState('');
     const [level, setLevel] = useState('Beginner');
+    const [programmingExp, setProgrammingExp] = useState('Beginner');
+    const [roboticsBackground, setRoboticsBackground] = useState('None');
+    const [primaryInterest, setPrimaryInterest] = useState('Both');
     const [mounted, setMounted] = useState(false);
     const [error, setError] = useState('');
     const [recoveredPassword, setRecoveredPassword] = useState('');
@@ -71,7 +77,7 @@ export default function AuthWrapper({ children }: { children: React.ReactNode })
             return;
         }
 
-        const newUser = { name, email, password, level };
+        const newUser = { name, email, password, level, programmingExp, roboticsBackground, primaryInterest };
         users.push(newUser);
         localStorage.setItem('registeredUsers', JSON.stringify(users));
 
@@ -204,6 +210,47 @@ export default function AuthWrapper({ children }: { children: React.ReactNode })
                                 <option value="Beginner">Beginner</option>
                                 <option value="Intermediate">Intermediate</option>
                                 <option value="Advanced">Advanced</option>
+                            </select>
+                        </div>
+
+                        <div className={styles.formGroup}>
+                            <label className={styles.label}>Programming Experience</label>
+                            <select
+                                className={styles.select}
+                                value={programmingExp}
+                                onChange={(e) => setProgrammingExp(e.target.value)}
+                            >
+                                <option value="None">None</option>
+                                <option value="Beginner">Beginner</option>
+                                <option value="Intermediate">Intermediate</option>
+                                <option value="Advanced">Advanced</option>
+                            </select>
+                        </div>
+
+                        <div className={styles.formGroup}>
+                            <label className={styles.label}>Robotics Background</label>
+                            <select
+                                className={styles.select}
+                                value={roboticsBackground}
+                                onChange={(e) => setRoboticsBackground(e.target.value)}
+                            >
+                                <option value="None">None</option>
+                                <option value="Hobby">Hobby</option>
+                                <option value="Student">Student</option>
+                                <option value="Professional">Professional</option>
+                            </select>
+                        </div>
+
+                        <div className={styles.formGroup}>
+                            <label className={styles.label}>Primary Interest</label>
+                            <select
+                                className={styles.select}
+                                value={primaryInterest}
+                                onChange={(e) => setPrimaryInterest(e.target.value)}
+                            >
+                                <option value="AI">Artificial Intelligence</option>
+                                <option value="Robotics">Robotics</option>
+                                <option value="Both">Both AI & Robotics</option>
                             </select>
                         </div>
                     </>

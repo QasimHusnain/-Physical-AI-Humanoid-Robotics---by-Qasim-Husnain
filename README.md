@@ -2,9 +2,10 @@
 
 > **AI-Native Robotics Education Platform** | Learn Physical AI from Zero to Autonomous Humanoid
 
-[![Live Demo](https://img.shields.io/badge/demo-live-brightgreen)](https://your-demo-url.vercel.app)
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Powered by Gemini](https://img.shields.io/badge/AI-Gemini%202.5%20Pro-orange)](https://ai.google.dev/)
+[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://ai-startup-book.vercel.app)
+[![GitHub Repo](https://img.shields.io/badge/💻_GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME/ai-startup-book)
+[![Demo Video](https://img.shields.io/badge/🎥_Demo-Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](YOUR_YOUTUBE_LINK)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg?style=for-the-badge)](LICENSE)
 
 ## 🌟 Overview
 
@@ -22,17 +23,28 @@ A comprehensive, **AI-powered** robotics education platform featuring a complete
 
 ---
 
+## 🎁 Bonus Features (Implemented)
+
+### ✅ User Personalization
+- **Signup Form:** Collects user background (Programming Exp, Robotics Knowledge, Interest).
+- **Tailored Experience:** Stores user profile for future content adaptation.
+
+### ✅ Multilingual Support (Urdu)
+- **Google Translate Widget:** Instantly translates all course content into Urdu (and other languages) to make robotics education accessible to a wider audience.
+
+---
+
 ## 🎥 Demo
 
-**[Watch Demo Video](YOUR_YOUTUBE_LINK)** (3 min)
+**[Watch Demo Video](YOUR_YOUTUBE_LINK)** (90 seconds)
 
-![Homepage](docs/static/img/screenshot-homepage.png)
+![Homepage](static/img/screenshot-homepage.png)
 *Modern, gradient-themed homepage with 6 interactive module cards*
 
-![Chatbot](docs/static/img/screenshot-chatbot.png)
+![Chatbot](static/img/screenshot-chatbot.png)
 *WhatsApp-style AI chatbot with grounded responses and source citations*
 
-![Progress Tracker](docs/static/img/screenshot-progress.png)
+![Progress Tracker](static/img/screenshot-progress.png)
 *Visual progress tracking with circular indicator and module breakdowns*
 
 ---
@@ -49,8 +61,8 @@ A comprehensive, **AI-powered** robotics education platform featuring a complete
 
 ```bash
 # Clone repository
-git clone https://github.com/QasimHusnain/hakathon-I
-cd hakathon-I/ai-startup-book
+git clone https://github.com/YOUR_USERNAME/ai-startup-book.git
+cd ai-startup-book
 
 # Install dependencies
 npm install
@@ -166,56 +178,16 @@ npm start
 
 ---
 
-## 🎯 Key Features Deep Dive
-
-### 1. **AI-Powered RAG Chatbot**
-- Uses Gemini 2.5 Pro with strict grounding
-- Mandatory source citations
-- Relevance confidence scoring
-- Context-aware answers from 17 chapters
-
-### 2. **Automatic Progress Tracking**
-- Detects chapter visits
-- Tracks time spent (1 min threshold)
-- Monitors scroll depth (90% threshold)
-- Saves progress in localStorage
-- Visual circular progress indicator
-
-### 3. **3D Robot Avatar**
-- Cinematic space creature design
-- Glossy materials with glowing elements
-- Breathing animation
-- Interactive "Talk to Bot" button
-- Deep space nebula environment
-
-### 4. **Smart Authentication**
-- Email/password sign up
-- Forgot password recovery
-- Per-user chat history
-- Progress persistence
-
----
-
-## 📊 Stats
-
-- **17 Chapters** across 6 modules
-- **40,000+ words** of educational content
-- **50+ code examples**
-- **15+ mini projects**
-- **Auto-tracking** with dual triggers (time & scroll)
-
----
-
 ## 🎨 Screenshots
 
 ### Homepage Hero Section
-![Hero](docs/static/img/hero.png)
+![Hero](static/img/hero.png)
 
 ### Module Cards
-![Modules](docs/static/img/modules.png)
+![Modules](static/img/modules.png)
 
 ### 3D Robot Avatar
-![Avatar](docs/static/img/avatar.png)
+![Avatar](static/img/avatar.png)
 
 ---
 
@@ -254,20 +226,12 @@ MIT License - see [LICENSE](LICENSE) file for details
 
 ---
 
-## 📞 Support
-
-Found a bug? Have a question?
-- Open an [Issue](https://github.com/QasimHusnain/hakathon-I/issues)
-- Email: qasimhusnain@example.com
-
----
-
 <div align="center">
 
 **⭐ Star this repo if you find it helpful!**
 
 Made with ❤️ for the Physical AI community
 
-[Demo](https://your-demo.vercel.app) • [Report Bug](https://github.com/QasimHusnain/hakathon-I/issues) • [Request Feature](https://github.com/QasimHusnain/hakathon-I/issues)
+[Demo](https://ai-startup-book.vercel.app) • [Report Bug](https://github.com/YOUR_USERNAME/ai-startup-book/issues)
 
 </div>
