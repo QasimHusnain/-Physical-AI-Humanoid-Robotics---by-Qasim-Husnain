@@ -1,4 +1,4 @@
-# 🤖 Physical AI & Humanoid Robotics Course
+# 🤖 Physical AI & Humanoid Robotics - by Qasim Husnain
 
 > **AI-Native Robotics Education Platform** | Learn Physical AI from Zero to Autonomous Humanoid
 

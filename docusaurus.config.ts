@@ -5,8 +5,8 @@ import type * as Preset from '@docusaurus/preset-classic';
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
 const config: Config = {
-  title: 'AI Startup Book',
-  tagline: 'A step-by-step guide to building an AI startup',
+  title: 'Physical AI & Humanoid Robotics',
+  tagline: 'by Qasim Husnain',
   favicon: 'img/favicon.ico',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
@@ -15,14 +15,14 @@ const config: Config = {
   },
 
   // Set the production url of your site here
-  url: 'https://your-docusaurus-site.example.com',
+  url: 'https://ai-startup-book.vercel.app',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: '/',
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'https://github.com/QasimHusnain', // Usually your GitHub org/user name.
+  organizationName: 'QasimHusnain', // Usually your GitHub org/user name.
   projectName: 'ai-startup-book', // Usually your repo name.
 
   onBrokenLinks: 'throw',

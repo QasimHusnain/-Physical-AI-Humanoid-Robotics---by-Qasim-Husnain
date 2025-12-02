@@ -40,11 +40,13 @@ function HomepageHeader() {
 
         {/* Main Title */}
         <Heading as="h1" className={styles.heroTitle}>
-          <span className={styles.titleGradient}>AI Startup Book</span>
+          <span className={styles.titleGradient}>Physical AI & Humanoid Robotics</span>
         </Heading>
 
         {/* Subtitle */}
         <p className={styles.heroSubtitle}>
+          by <strong>Qasim Husnain</strong>
+          <br />
           Master the future of robotics with <strong>AI-powered systems</strong>, from ROS 2 to Vision-Language-Action models
         </p>
 
