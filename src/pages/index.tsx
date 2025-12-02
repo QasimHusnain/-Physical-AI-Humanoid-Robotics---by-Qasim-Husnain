@@ -21,11 +21,11 @@ function HomepageHeader() {
       <div className={styles.heroBackground}>
         <div className={styles.gradientMesh}></div>
         <div className={styles.floatingParticles}>
-          {[...Array(20)].map((_, i) => (
+          {[...Array(50)].map((_, i) => (
             <div key={i} className={styles.particle} style={{
               left: `${Math.random() * 100}%`,
-              animationDelay: `${Math.random() * 5}s`,
-              animationDuration: `${5 + Math.random() * 10}s`
+              animationDelay: `-${Math.random() * 20}s`,
+              animationDuration: `${10 + Math.random() * 20}s`
             }}></div>
           ))}
         </div>
