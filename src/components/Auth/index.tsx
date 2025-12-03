@@ -11,7 +11,12 @@ interface UserProfile {
     primaryInterest?: string;
 }
 
-export default function AuthWrapper({ children }: { children: React.ReactNode }) {
+interface AuthWrapperProps {
+    children: React.ReactNode;
+    requireAuth?: boolean; // New prop to control if auth is required
+}
+
+export default function AuthWrapper({ children, requireAuth = true }: AuthWrapperProps) {
     const [user, setUser] = useState<UserProfile | null>(null);
     const [mode, setMode] = useState<'signin' | 'signup' | 'forgot'>('signin');
     const [name, setName] = useState('');
@@ -122,18 +127,14 @@ export default function AuthWrapper({ children }: { children: React.ReactNode })
 
     if (!mounted) return null;
 
+    // If auth is not required for this route, render children directly
+    if (!requireAuth) {
+        return <>{children}</>;
+    }
+
+    // If user is authenticated, render children without overlay
     if (user) {
-        return (
-            <>
-                <div className={styles.logoutContainer}>
-                    <button className={styles.logoutButton} onClick={handleLogout}>
-                        Logout
-                    </button>
-                    <span className={styles.welcomeText}>Welcome, {user.name}!</span>
-                </div>
-                {children}
-            </>
-        );
+        return <>{children}</>;
     }
 
     return (

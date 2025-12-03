@@ -4,7 +4,7 @@ import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import HomepageFeatures from '@site/src/components/HomepageFeatures';
 import Heading from '@theme/Heading';
-import AuthWrapper from '@site/src/components/Auth';
+
 import ChatBot from '@site/src/components/ChatBot';
 import RoboAvatar from '@site/src/components/RoboAvatar';
 import ProgressTracker from '@site/src/components/ProgressTracker';
@@ -86,28 +86,26 @@ export default function Home(): JSX.Element {
   const [isChatOpen, setIsChatOpen] = useState(false);
 
   return (
-    <AuthWrapper>
-      <Layout
-        title={`Hello from ${siteConfig.title} `}
-        description="Description will go into a meta tag in <head />">
-        <HomepageHeader />
-        <main>
-          <HomepageFeatures />
+    <Layout
+      title={`Hello from ${siteConfig.title} `}
+      description="Description will go into a meta tag in <head />">
+      <HomepageHeader />
+      <main>
+        <HomepageFeatures />
 
-          {/* RoboAvatar Section */}
-          <section style={{ padding: '4rem 0', background: '#050a14' }}>
-            <div className="container">
-              <RoboAvatar onTalkClick={() => setIsChatOpen(true)} />
-            </div>
-          </section>
+        {/* RoboAvatar Section */}
+        <section style={{ padding: '4rem 0', background: '#050a14' }}>
+          <div className="container">
+            <RoboAvatar onTalkClick={() => setIsChatOpen(true)} />
+          </div>
+        </section>
 
-          {/* Chat Interface */}
-          <ChatBot isOpen={isChatOpen} onClose={() => setIsChatOpen(false)} />
+        {/* Chat Interface */}
+        <ChatBot isOpen={isChatOpen} onClose={() => setIsChatOpen(false)} />
 
-          {/* Progress Tracker */}
-          <ProgressTracker />
-        </main>
-      </Layout>
-    </AuthWrapper>
+        {/* Progress Tracker */}
+        <ProgressTracker />
+      </main>
+    </Layout>
   );
 }
