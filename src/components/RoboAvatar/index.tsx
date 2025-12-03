@@ -158,7 +158,7 @@ export default function RoboAvatar({ onTalkClick }: { onTalkClick: () => void })
                 </Canvas>
             </div>
             <div className={styles.controls}>
-                <h3 className={styles.title}>RoboChat Assistant</h3>
+                <h3 className={styles.title}>Robo Chat</h3>
                 <p className={styles.subtitle}>Your AI-powered course companion from the stars ✨</p>
                 <button className={styles.talkButton} onClick={onTalkClick}>
                     <span className={styles.buttonGlow}></span>

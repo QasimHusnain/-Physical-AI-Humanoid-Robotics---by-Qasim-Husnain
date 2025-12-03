@@ -126,7 +126,7 @@ export default function ChatBot({ isOpen, onClose }: ChatBotProps) {
                     <div className={styles.headerInfo}>
                         <div className={styles.avatar}>🤖</div>
                         <div>
-                            <h3 className={styles.botName}>RoboChat</h3>
+                            <h3 className={styles.botName}>Robo Chat</h3>
                             <span className={styles.status}>Online</span>
                         </div>
                     </div>

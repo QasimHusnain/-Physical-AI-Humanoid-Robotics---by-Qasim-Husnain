@@ -14,8 +14,8 @@
 
 .chatWindow {
     width: 100%;
-    max-width: 450px;
-    height: 80vh;
+    max-width: 380px;
+    height: 70vh;
     background: #0d1b2a;
     /* Dark background */
     border-radius: 12px;
